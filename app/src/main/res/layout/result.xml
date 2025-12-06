@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="15dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/tvTop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1등 그림 제목"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"/>
+
+        <ImageView
+            android:id="@+id/imgTop"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:scaleType="fitCenter"
+            android:layout_marginBottom="20dp"/>
+
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1">
+
+            <TableRow android:layout_marginTop="6dp">
+                <TextView android:text="독서하는 소녀" android:textSize="18sp"/>
+                <RatingBar android:id="@+id/rbar1"
+                    style="?android:attr/ratingBarStyleIndicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"/>
+            </TableRow>
+
+            <TableRow android:layout_marginTop="6dp">
+                <TextView android:text="꽃장식 모자 소녀" android:textSize="18sp"/>
+                <RatingBar android:id="@+id/rbar2"
+                    style="?android:attr/ratingBarStyleIndicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"/>
+            </TableRow>
+
+            <TableRow android:layout_marginTop="6dp">
+                <TextView android:text="부채를 든 소녀" android:textSize="18sp"/>
+                <RatingBar android:id="@+id/rbar3"
+                    style="?android:attr/ratingBarStyleIndicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"/>
+            </TableRow>
+
+            <TableRow android:layout_marginTop="6dp">
+                <TextView android:text="이레느깡 단 베르양" android:textSize="18sp"/>
+                <RatingBar android:id="@+id/rbar4"
+                    style="?android:attr/ratingBarStyleIndicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"/>
+            </TableRow>
+
+            <TableRow android:layout_marginTop="6dp">
+                <TextView android:text="잠자는 소녀" android:textSize="18sp"/>
+                <RatingBar android:id="@+id/rba5"
+                    style="?android:attr/ratingBarStyleIndicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"/>
+            </TableRow>
+
+            <TableRow android:layout_marginTop="6dp">
+                <TextView android:text="테라스의 두 자매" android:textSize="18sp"/>
+                <RatingBar android:id="@+id/rbar6"
+                    style="?android:attr/ratingBarStyleIndicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"/>
+            </TableRow>
+
+            <TableRow android:layout_marginTop="6dp">
+                <TextView android:text="피아노 레슨" android:textSize="18sp"/>
+                <RatingBar android:id="@+id/rbar7"
+                    style="?android:attr/ratingBarStyleIndicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"/>
+            </TableRow>
+
+            <TableRow android:layout_marginTop="6dp">
+                <TextView android:text="피아노 앞의 소녀들" android:textSize="18sp"/>
+                <RatingBar android:id="@+id/rbar8"
+                    style="?android:attr/ratingBarStyleIndicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"/>
+            </TableRow>
+
+            <TableRow android:layout_marginTop="6dp">
+                <TextView android:text="해변에서" android:textSize="18sp"/>
+                <RatingBar android:id="@+id/rbar9"
+                    style="?android:attr/ratingBarStyleIndicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"/>
+            </TableRow>
+
+        </TableLayout>
+
+        <Button
+            android:id="@+id/btnReturn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="돌아가기"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"/>
+    </LinearLayout>
+</ScrollView>
